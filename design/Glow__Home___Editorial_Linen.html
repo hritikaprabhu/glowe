@@ -1,0 +1,711 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glowé Skincare — Your Skin. Your Glow. Every Day.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="511e6dd2e3d9352f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-cream': '#FFF8F3',
+        'dusty-rose': '#E8C7C8',
+        'muted-plum': '#8C5A68',
+        'deep-charcoal': '#292526',
+        'soft-sage': '#C9D8C0',
+        'primary': '#8C5A68',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEF',
+        'on-primary-container': '#4C2430',
+        'secondary': '#E8C7C8',
+        'on-secondary': '#291718',
+        'secondary-container': '#FFECEC',
+        'on-secondary-container': '#402B2C',
+        'tertiary': '#C9D8C0',
+        'on-tertiary': '#131F10',
+        'tertiary-container': '#E6F5DC',
+        'on-tertiary-container': '#273423',
+        'surface': '#FFF8F3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FDF3EC',
+        'surface-container': '#F8ECE6',
+        'surface-container-high': '#F1E3DC',
+        'on-surface': '#292526',
+        'on-surface-variant': '#5C5355',
+        'outline': '#827376',
+        'outline-variant': '#E3D4D6',
+        'success': '#3D6B4F',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    Object.assign(globalThis.tailwind.config.theme.extend.colors, {
+      'primary': '#3E6B4C',
+      'on-primary': '#FFFFFF',
+      'primary-container': '#DCEBDF',
+      'on-primary-container': '#193522',
+      'secondary': '#EDE8DF',
+      'on-secondary': '#27241D',
+      'secondary-container': '#E7EFE3',
+      'on-secondary-container': '#1C2E21',
+      'tertiary': '#EBD8D8',
+      'on-tertiary': '#2D1D1E',
+      'tertiary-container': '#F3E4E3',
+      'on-tertiary-container': '#3D2627',
+      'surface': '#F6F8F4',
+      'surface-container-lowest': '#FFFFFF',
+      'surface-container-low': '#EDF2EA',
+      'surface-container': '#E3ECE0',
+      'surface-container-high': '#D8E3D4',
+      'on-surface': '#1B2B20',
+      'on-surface-variant': '#4A5B4E',
+      'outline': '#6E8072',
+      'outline-variant': '#CFDDD0',
+    });
+    globalThis.tailwind.config.theme.extend.fontFamily = {
+      'display': ['"Cormorant Garamond"', 'serif'],
+      'headline': ['"Cormorant Garamond"', 'serif'],
+      'title': ['"DM Sans"', 'sans-serif'],
+      'body': ['"DM Sans"', 'sans-serif'],
+      'label': ['"DM Sans"', 'sans-serif'],
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Centered Editorial) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-md">
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-lg">
+          <a href="#top" class="font-body text-label-lg text-primary border-b-2 border-primary pb-xs" data-design-text-token="label-lg">Home</a>
+          <a href="#best-sellers" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="#collections" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Young Skin</a>
+          <a href="#collections" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Timeless</a>
+        </nav>
+
+        <a href="#top" class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Glowé</span>
+        </a>
+
+        <div class="flex items-center gap-lg">
+          <nav aria-label="Secondary navigation" class="hidden lg:flex items-center gap-lg">
+            <a href="#skin-age-quiz" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Skin Age</a>
+            <a href="#routine-builder" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Build My Routine</a>
+            <a href="#ingredients" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Ingredients</a>
+          </nav>
+
+          <div class="flex items-center gap-xs shrink-0">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="View wishlist" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            </button>
+            <button id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+              <span id="bag-count" class="absolute top-1 right-1 min-w-4 h-4 px-xs rounded-full bg-primary text-on-primary font-body text-label-sm flex items-center justify-center tabular-nums">0</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Centered Editorial Hero -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-2xl md:py-3xl">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-lg mb-2xl">
+          <span class="inline-flex items-center gap-xs rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-md" data-design-text-token="label-md">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">spa</span>
+            Glow At Every Stage
+          </span>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            Your Skin. Your Glow. Every Day.
+          </h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            Simple skincare made for every stage of your skin journey. Discover gentle daily essentials, transparent ingredients, and a routine tailored to your skin.
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center gap-md pt-xs">
+            <a href="#best-sellers" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-xl py-md font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container">
+              <span data-design-text-token="label-lg">Shop Skincare</span>
+            </a>
+            <a href="#skin-age-quiz" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-xl py-md font-body text-label-lg transition-colors duration-state-change hover:bg-secondary-container">
+              <span data-design-text-token="label-lg">Find My Routine</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-xl overflow-hidden bg-surface-container-low border border-outline-variant max-w-5xl mx-auto">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDq9iXqSPxFWRWcmwJmZ4U5PQWGroAZDjdhPtal5ETMYdKyJpZ8TB7x2ru2y55zS9mwbaUoyTwbWr8wF5xRv4c-X73Loq8eFqdi5e5Wsza2I9QvSH_JcwSUPHommLsSpaR8Y4pZtPJfnj3FiYAbnwn6M7QtXgvoUEhtJ_-xGCkRVNX9xzpVQ9itJVQz_MsIlQMQUOb4EchX8W1YsK_CRJWD1w99Mc_4BmuNlEDivSzch_zf5F8WF_ca" alt="Glowé Skincare bottles, frosted serum dropper, and cream jar arranged on warm cream travertine in soft morning light" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="ebad76c0093c2aa1===../../images/hero_skincare.jpg">
+        </div>
+      </section>
+
+      <!-- 2. Shop by Category (3x2 Editorial Grid) -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-2xl border-t border-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-md mb-xl">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Shop by Category</h2>
+            <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Thoughtful formulas for every step of your daily ritual.</p>
+          </div>
+          <a href="#best-sellers" class="font-body text-label-lg text-primary hover:text-on-primary-container inline-flex items-center gap-xs" data-design-text-token="label-lg">
+            View all products
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg items-stretch">
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">water_drop</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Cleansers</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">opacity</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Moisturizers</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">science</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Serums</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">wb_sunny</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Sunscreen</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">face_retouching_natural</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Face Masks</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <a href="#best-sellers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex items-center justify-between gap-md transition-colors duration-state-change hover:bg-secondary-container hover:border-primary">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">eco</span>
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Lip &amp; Eye</span>
+            </div>
+            <span class="material-symbols-outlined text-label-lg text-on-surface-variant group-hover:translate-x-1 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 3. Best Sellers -->
+      <section id="best-sellers" class="max-w-7xl mx-auto px-md md:px-xl py-2xl border-t border-outline-variant">
+        <div class="text-center max-w-2xl mx-auto mb-xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Best Sellers</h2>
+          <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Everyday essentials loved for gentle, comfortable results.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col justify-between gap-md">
+            <div class="flex flex-col gap-md">
+              <div class="aspect-square w-full rounded bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApDdsATWKKVL3TmOJp-VH8YJLQz22Apvzsm0r7zfyzJKAChipCvcfgN1A4CUQFW8zh9cJ9iB_Gs7l4biEbMACLdHMvVLvP-E5qNFgEoin_-FSwBOkcf9Gb4oRAj0dqyDBKilytoIFHTQGXgrLf5leLdSZKP6Beb13qiLhX15wjUIc7o-MI0ZWuVAT09Hqf0-zDq8XsUmL4p8bX72eGhJyAtOp-lLb67uojru5aRoxrOraj3L508m-UyDcU" alt="Glowé Gentle Cleanser" class="w-full h-full object-cover" data-stitch-original-src="28fb3d767bf0a058===../../images/product_cleanser.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glowé Gentle Cleanser</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">For everyday cleansing.</p>
+                </div>
+                <span class="font-title text-title-md text-on-surface tabular-nums shrink-0" data-design-text-token="title-md">$22</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" onclick="addToBag(&#39;Glowé Gentle Cleanser&#39;)" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline-variant px-lg py-sm font-body text-label-lg transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col justify-between gap-md">
+            <div class="flex flex-col gap-md">
+              <div class="aspect-square w-full rounded bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJmtDZdny47z4MZ9aWpunfgvX4PpU7Qnq8czAn0459B37Angspl8j7r5mtXY-Py4-2RHoVaERIlnTR6bejByDbq_hwTHrUeZzK4M-Xa00d3zTzav12wav9kpn2wZ-aQBYWQIsBuH-bDhiM_ERSjMZ0EQiYLm-K5oMrL1-gX5E4FQRBwQTmvJvbDBskFWgszGsRhBoOAIugCJi18_l38rR94kZ22LXMGpntQImAnoQkpU6FFqEIMwtckVCsnz97" alt="Glowé Dew Drop Moisturizer" class="w-full h-full object-cover" data-stitch-original-src="3ca72e72f890d73b===../../images/product_moisturizer.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glowé Dew Drop Moisturizer</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Lightweight daily hydration.</p>
+                </div>
+                <span class="font-title text-title-md text-on-surface tabular-nums shrink-0" data-design-text-token="title-md">$28</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" onclick="addToBag(&#39;Glowé Dew Drop Moisturizer&#39;)" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline-variant px-lg py-sm font-body text-label-lg transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col justify-between gap-md">
+            <div class="flex flex-col gap-md">
+              <div class="aspect-square w-full rounded bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBszRKtxLxQXGegrZF8augf1ejBFFPAUY6kuqKgWaJV0uZqwD8qsGRDvG9AOshoWpYtIMX8DgFR4_QPB-_rfFWXasXRNLgF0k2ZT_nfGFklaLC9quaFc-9Xzz_9Yckd8IpI-DXKWjgm6RijGjMvGxgNFj-5x8xQJH7QSWxDvDfIkzf08tBhLJdRbhdDy-4f7HzrWsPRuPmFyMTig9gpV7XUTwDcUlxZYb__NSXEXPbfS_lJ_qmF7Wo" alt="Glowé Glass Skin Serum" class="w-full h-full object-cover" data-stitch-original-src="467f477bee18a150===../../images/product_serum.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glowé Glass Skin Serum</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Hydration-focused serum for a fresh glow.</p>
+                </div>
+                <span class="font-title text-title-md text-on-surface tabular-nums shrink-0" data-design-text-token="title-md">$34</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" onclick="addToBag(&#39;Glowé Glass Skin Serum&#39;)" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline-variant px-lg py-sm font-body text-label-lg transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col justify-between gap-md">
+            <div class="flex flex-col gap-md">
+              <div class="aspect-square w-full rounded bg-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUt_epJpAYQiFUjcaqlQsOAzKL4xZ_0vdtAqmm4YTR9bbdmy6fyKb3pGBHJFMQ35CQ8nArjxaL0YzIsHsKfrDaD7MCn28ID1Wfut8TUjZ4bX_yA2DMtvfkWSt5mWZ_6cgFxGT9zSlKRzrreAaKYK9mUjserchd-ZhqFzPlnJOD_m4pdmOaQ49SzilhRHEruPverWjDCY2hG1oAJ5k3RY5aRfyzYqMtF0w-sHQarNIbLnmttgHz" alt="Glowé Daily Shield SPF" class="w-full h-full object-cover" data-stitch-original-src="3dbbc4f1e4d5bd01===../../images/product_spf.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-sm">
+                <div>
+                  <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glowé Daily Shield SPF</h3>
+                  <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Daily sun protection.</p>
+                </div>
+                <span class="font-title text-title-md text-on-surface tabular-nums shrink-0" data-design-text-token="title-md">$26</span>
+              </header>
+            </div>
+            <footer>
+              <button type="button" onclick="addToBag(&#39;Glowé Daily Shield SPF&#39;)" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline-variant px-lg py-sm font-body text-label-lg transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Skin Age Quiz + Routine Builder Side-by-Side Feature -->
+      <section id="skin-age-quiz" class="max-w-7xl mx-auto px-md md:px-xl py-xl">
+        <div class="bg-secondary-container border border-outline-variant rounded-lg p-xl md:p-3xl flex flex-col items-center text-center gap-lg">
+          <span class="inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface px-md py-xs font-body text-label-md border border-outline-variant" data-design-text-token="label-md">
+            Which Glow Are You?
+          </span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-secondary-container text-balance max-w-2xl" data-design-text-token="headline-lg">
+            What&#39;s Your Skin Age?
+          </h2>
+          <p class="font-body text-body-lg text-on-secondary-container max-w-prose text-pretty" data-design-text-token="body-lg">
+            Your birth age is just one number. Answer 6 quick questions about your habits and discover your Glow Profile and personalized routine.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md w-full text-left pt-sm">
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">water_drop</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Hydration Hero</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Moisture-focused care</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">auto_awesome</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Glow Getter</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Fresh-looking radiance</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">shield</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Barrier Protector</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Simple, gentle support</p>
+            </div>
+            <div class="bg-surface-container-lowest border border-outline-variant rounded-md p-md flex flex-col gap-xs">
+              <span class="material-symbols-outlined text-primary text-headline-sm" aria-hidden="true">spa</span>
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Calm &amp; Care</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Soothing daily comfort</p>
+            </div>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-xl py-md font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container">
+            <span data-design-text-token="label-lg">Take the 60-Second Quiz</span>
+          </button>
+          <p class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+            Your Glow Profile is an entertainment and skincare-guidance tool, not a medical or dermatological assessment.
+          </p>
+        </div>
+      </section>
+
+      <!-- 5. Build Your Routine -->
+      <section id="routine-builder" class="max-w-7xl mx-auto px-md md:px-xl py-2xl">
+        <div class="bg-surface-container-low border border-outline-variant rounded-lg p-xl md:p-2xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-md">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Build Your Routine</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Pick your skin type and routine size to preview a simple daily regimen with zero guesswork.
+              </p>
+
+              <div class="flex flex-col gap-sm pt-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">1. Skin Type</span>
+                <div class="flex flex-wrap gap-sm" id="skin-type-chips">
+                  <button type="button" onclick="selectSkinType(this, &#39;Dry&#39;)" class="skin-chip inline-flex items-center rounded-full bg-primary text-on-primary border border-primary px-md py-sm font-body text-label-md">Dry</button>
+                  <button type="button" onclick="selectSkinType(this, &#39;Oily&#39;)" class="skin-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container">Oily</button>
+                  <button type="button" onclick="selectSkinType(this, &#39;Combination&#39;)" class="skin-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container">Combination</button>
+                  <button type="button" onclick="selectSkinType(this, &#39;Normal&#39;)" class="skin-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container">Normal</button>
+                  <button type="button" onclick="selectSkinType(this, &#39;Sensitive&#39;)" class="skin-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container">Sensitive</button>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-sm pt-xs">
+                <span class="font-body text-label-md text-on-surface" data-design-text-token="label-md">2. Routine Size</span>
+                <div class="flex flex-wrap gap-sm" id="routine-size-chips">
+                  <button type="button" onclick="selectRoutineSize(this, &#39;Simple&#39;)" class="size-chip inline-flex items-center rounded-full bg-primary text-on-primary border border-primary px-md py-sm font-body text-label-md">Simple — 3 products</button>
+                  <button type="button" onclick="selectRoutineSize(this, &#39;Balanced&#39;)" class="size-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container">Balanced — 4–5 products</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-md">
+                <div>
+                  <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Recommended Daily Flow</span>
+                  <h3 id="routine-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Simple Routine for Dry Skin</h3>
+                </div>
+                <span id="routine-count" class="inline-flex items-center rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-md tabular-nums" data-design-text-token="label-md">3 Steps</span>
+              </div>
+
+              <div id="routine-steps" class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+                <div class="bg-surface-container-low rounded p-md flex flex-col gap-xs">
+                  <span class="font-body text-label-sm text-primary" data-design-text-token="label-sm">Step 1 · Cleanse</span>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Gentle Daily Cleanser</p>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Non-stripping daily wash</p>
+                </div>
+                <div class="bg-surface-container-low rounded p-md flex flex-col gap-xs">
+                  <span class="font-body text-label-sm text-primary" data-design-text-token="label-sm">Step 2 · Moisturize</span>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Dew Drop Moisturizer</p>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Soft barrier hydration</p>
+                </div>
+                <div class="bg-surface-container-low rounded p-md flex flex-col gap-xs">
+                  <span class="font-body text-label-sm text-primary" data-design-text-token="label-sm">Step 3 · Protect</span>
+                  <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Daily Shield SPF 50</p>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Broad-spectrum finish</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Young Skin & Glowé Timeless Collections (Alternating Editorial Rows) -->
+      <section id="collections" class="max-w-7xl mx-auto px-md md:px-xl py-2xl border-t border-outline-variant flex flex-col gap-xl">
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBirtk2atJrhSVkSmHdf8i9KPtntXlbMzhM3eMB8VvjyP5ZVgztkbT7giDspK6vQchTENaKx-NdXk6atZMxwYNrx1SdxS2ssWQ_6_jHXArUhI55FC73YG9wlR6hqHsmnwFSnet3_wvCejCg_V36sMcEOZEW-aqETQFzmnKWx1_3_cKcpDlYsjB6j_7zieXjhQvR_MAc2lFgwMgDOlMYaoEo49ltw_hIYbKzSv4c1Bc1FN7XgOB8llmnAld1u4tQDg" alt="Smiling young woman in her twenties with fresh, naturally glowing skin" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="87ce01da18f657c0===../../images/collection_young_skin.jpg">
+          </div>
+          <div class="lg:col-span-6 p-xl md:p-2xl flex flex-col gap-md">
+            <span class="inline-flex self-start items-center rounded-full bg-secondary-container text-on-secondary-container px-md py-xs font-body text-label-md" data-design-text-token="label-md">Young Skin Collection</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface" data-design-text-token="headline-md">Your Everyday Glow Starts Here.</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Simple skincare routines designed for busy days, late nights, and everything in between. Cleanse, hydrate, treat, and protect with zero overwhelm.
+            </p>
+            <div class="pt-xs">
+              <a href="#best-sellers" class="inline-flex items-center gap-xs font-body text-label-lg text-primary hover:text-on-primary-container" data-design-text-token="label-lg">
+                Explore Young Skin
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 lg:order-2">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCe6W6MAz06xoiSLxRLUK__h0LJiwMofGH-iMa2DN9PGv3vNByWKlJy_FejiRG13Mnq7wfWFV5q21fDslMVvK2mcJZl9qh6SnCuWSFtQD_92fpxonXXfnX657MMjFc4fgGJIvpnW-fpeVgxdD1sf2fgziErT8AIAMadDfPDKyFss8SKnCWv6XwPolv0gSvFHmTt7GTMGtr7MgNjpwhraWB15gxBAVZImWtLp0K3gULEanQHNy60J3UaQdkpCrS_" alt="Radiant woman in her late forties with healthy-looking luminous skin" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="625d44638017c4fc===../../images/collection_timeless.jpg">
+          </div>
+          <div class="lg:col-span-6 lg:order-1 p-xl md:p-2xl flex flex-col gap-md">
+            <span class="inline-flex self-start items-center rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-md" data-design-text-token="label-md">Glowé Timeless · Mature Skin</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface" data-design-text-token="headline-md">Care for the skin you&#39;re in.</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Rich, nourishing skincare designed to support mature skin&#39;s changing needs—deep hydration, barrier comfort, and supple-looking firmness.
+            </p>
+            <div class="pt-xs">
+              <a href="#best-sellers" class="inline-flex items-center gap-xs font-body text-label-lg text-primary hover:text-on-primary-container" data-design-text-token="label-lg">
+                Explore Glowé Timeless
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 7. Ingredient Spotlight -->
+      <section id="ingredients" class="max-w-7xl mx-auto px-md md:px-xl py-2xl border-t border-outline-variant">
+        <div class="text-center max-w-2xl mx-auto mb-xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Ingredient Spotlight</h2>
+          <p class="font-body text-body-md text-on-surface-variant mt-xs" data-design-text-token="body-md">Plain-language education on what goes into every bottle.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <header class="flex flex-col gap-xs">
+              <span class="inline-flex self-start items-center gap-xs rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-sm" data-design-text-token="label-sm">Hydration</span>
+              <h3 class="font-headline text-headline-sm text-on-surface pt-xs" data-design-text-token="headline-sm">Hyaluronic Acid</h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Helps the skin retain moisture and feel soft, plump, and comfortable all day.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <header class="flex flex-col gap-xs">
+              <span class="inline-flex self-start items-center gap-xs rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-sm" data-design-text-token="label-sm">Tone &amp; Balance</span>
+              <h3 class="font-headline text-headline-sm text-on-surface pt-xs" data-design-text-token="headline-sm">Niacinamide</h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Supports the skin barrier and improves the appearance of uneven-looking tone.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <header class="flex flex-col gap-xs">
+              <span class="inline-flex self-start items-center gap-xs rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-sm" data-design-text-token="label-sm">Barrier Care</span>
+              <h3 class="font-headline text-headline-sm text-on-surface pt-xs" data-design-text-token="headline-sm">Ceramides</h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Skin-identical lipids that cushion dryness and support a healthy skin barrier.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-md p-lg flex flex-col gap-md">
+            <header class="flex flex-col gap-xs">
+              <span class="inline-flex self-start items-center gap-xs rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-sm" data-design-text-token="label-sm">Radiance</span>
+              <h3 class="font-headline text-headline-sm text-on-surface pt-xs" data-design-text-token="headline-sm">Vitamin C</h3>
+            </header>
+            <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Antioxidant skincare that brightens the look of dullness for a fresh glow.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 8. Customer Reviews -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-2xl border-t border-outline-variant">
+        <div class="text-center mb-xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Loved by Real Routines</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-lg items-stretch">
+          <blockquote class="h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-md text-center">
+            <p class="font-headline text-headline-sm text-on-surface text-pretty" data-design-text-token="headline-sm">&#34;The cleanser has become my everyday essential.&#34;</p>
+            <footer class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Maya T. · Verified Buyer</footer>
+          </blockquote>
+
+          <blockquote class="h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-md text-center">
+            <p class="font-headline text-headline-sm text-on-surface text-pretty" data-design-text-token="headline-sm">&#34;I love how simple the routine is.&#34;</p>
+            <footer class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Elena R. · Glowé Timeless</footer>
+          </blockquote>
+
+          <blockquote class="h-full bg-surface-container-low border border-outline-variant rounded-md p-lg flex flex-col justify-between gap-md text-center">
+            <p class="font-headline text-headline-sm text-on-surface text-pretty" data-design-text-token="headline-sm">&#34;The moisturizer feels comfortable and lightweight.&#34;</p>
+            <footer class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Chloe K. · Verified Buyer</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- 9. Newsletter -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl py-2xl">
+        <div class="bg-tertiary-container border border-outline-variant rounded-lg p-xl md:p-3xl flex flex-col items-center text-center gap-lg">
+          <div class="max-w-xl flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-tertiary-container text-balance" data-design-text-token="headline-lg">Your weekly dose of glow.</h2>
+            <p class="font-body text-body-lg text-on-tertiary-container text-pretty" data-design-text-token="body-lg">
+              Get skincare tips, new launches and Glowé updates straight to your inbox.
+            </p>
+          </div>
+
+          <form onsubmit="handleNewsletter(event)" class="w-full max-w-md flex flex-col sm:flex-row items-stretch sm:items-center gap-sm">
+            <label class="relative flex items-center flex-1">
+              <span class="sr-only">Email address</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant absolute left-lg pointer-events-none">mail</span>
+              <input id="newsletter-email" type="email" required placeholder="Enter your email" class="w-full rounded-full bg-surface-container-lowest border border-outline-variant pl-3xl pr-lg py-md font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            </label>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-xl py-md font-body text-label-lg transition-colors duration-state-change hover:bg-on-primary-container shrink-0">
+              <span data-design-text-token="label-lg">Join Glowé</span>
+            </button>
+          </form>
+        </div>
+        <p id="newsletter-msg" hidden class="font-body text-label-md text-success mt-sm text-center" data-design-text-token="label-md">Thanks for joining Glowé! Your first skincare guide is on the way.</p>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant mt-xl">
+      <div class="max-w-7xl mx-auto px-md md:px-xl py-2xl">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-xl pb-2xl border-b border-outline-variant">
+          <div class="col-span-2 md:col-span-1 flex flex-col gap-sm">
+            <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Glowé</span>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Glow At Every Stage.</p>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Shop</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="#best-sellers" class="hover:text-on-surface">All Products</a></li>
+              <li><a href="#best-sellers" class="hover:text-on-surface">Cleansers</a></li>
+              <li><a href="#best-sellers" class="hover:text-on-surface">Moisturizers</a></li>
+              <li><a href="#best-sellers" class="hover:text-on-surface">Serums</a></li>
+              <li><a href="#best-sellers" class="hover:text-on-surface">Sunscreen</a></li>
+              <li><a href="#best-sellers" class="hover:text-on-surface">Skincare Sets</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Explore</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="#skin-age-quiz" class="hover:text-on-surface">Skin Age Quiz</a></li>
+              <li><a href="#routine-builder" class="hover:text-on-surface">Build Your Routine</a></li>
+              <li><a href="#ingredients" class="hover:text-on-surface">Ingredients</a></li>
+              <li><a href="#collections" class="hover:text-on-surface">Skincare Guide</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">About</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="#top" class="hover:text-on-surface">Our Story</a></li>
+              <li><a href="#top" class="hover:text-on-surface">Contact</a></li>
+              <li><a href="#top" class="hover:text-on-surface">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Social</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="#top" class="hover:text-on-surface">Instagram</a></li>
+              <li><a href="#top" class="hover:text-on-surface">Pinterest</a></li>
+              <li><a href="#top" class="hover:text-on-surface">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-lg flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-label-md text-on-surface-variant">
+          <span>© 2026 Glowé Skincare. All rights reserved.</span>
+          <span>Your Skin. Your Glow. Every Day.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    let bagCount = 0;
+    let currentSkinType = 'Dry';
+    let currentSize = 'Simple';
+    function addToBag() {
+      bagCount += 1;
+      const badge = document.getElementById('bag-count');
+      if (badge) badge.textContent = String(bagCount);
+    }
+    function selectSkinType(btn, type) {
+      currentSkinType = type;
+      document.querySelectorAll('.skin-chip').forEach((el) => {
+        el.className = 'skin-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container';
+      });
+      btn.className = 'skin-chip inline-flex items-center rounded-full bg-primary text-on-primary border border-primary px-md py-sm font-body text-label-md';
+      updateRoutinePreview();
+    }
+    function selectRoutineSize(btn, size) {
+      currentSize = size;
+      document.querySelectorAll('.size-chip').forEach((el) => {
+        el.className = 'size-chip inline-flex items-center rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant px-md py-sm font-body text-label-md hover:bg-secondary-container';
+      });
+      btn.className = 'size-chip inline-flex items-center rounded-full bg-primary text-on-primary border border-primary px-md py-sm font-body text-label-md';
+      updateRoutinePreview();
+    }
+    function updateRoutinePreview() {
+      const title = document.getElementById('routine-title');
+      const count = document.getElementById('routine-count');
+      if (title) title.textContent = currentSize + ' Routine for ' + currentSkinType + ' Skin';
+      if (count) count.textContent = currentSize === 'Simple' ? '3 Steps' : '4 Steps';
+    }
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const msg = document.getElementById('newsletter-msg');
+      if (msg) msg.hidden = false;
+    }
+  </script>
+
+
+</body></html>

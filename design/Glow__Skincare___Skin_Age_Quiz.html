@@ -1,0 +1,412 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glowé Skincare — What&#39;s Your Skin Age?</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="511e6dd2e3d9352f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'soft-cream': '#FFF8F3',
+        'dusty-rose': '#E8C7C8',
+        'muted-plum': '#8C5A68',
+        'deep-charcoal': '#292526',
+        'soft-sage': '#C9D8C0',
+        'primary': '#8C5A68',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEF',
+        'on-primary-container': '#4C2430',
+        'secondary': '#E8C7C8',
+        'on-secondary': '#291718',
+        'secondary-container': '#FFECEC',
+        'on-secondary-container': '#402B2C',
+        'tertiary': '#C9D8C0',
+        'on-tertiary': '#131F10',
+        'tertiary-container': '#E6F5DC',
+        'on-tertiary-container': '#273423',
+        'surface': '#FFF8F3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FDF3EC',
+        'surface-container': '#F8ECE6',
+        'surface-container-high': '#F1E3DC',
+        'on-surface': '#292526',
+        'on-surface-variant': '#5C5355',
+        'outline': '#827376',
+        'outline-variant': '#E3D4D6',
+        'success': '#3D6B4F',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '80px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    Object.assign(globalThis.tailwind.config.theme.extend.colors, {
+      'primary': '#3E6B4C',
+      'on-primary': '#FFFFFF',
+      'primary-container': '#DCEBDF',
+      'on-primary-container': '#193522',
+      'secondary': '#EDE8DF',
+      'on-secondary': '#27241D',
+      'secondary-container': '#E7EFE3',
+      'on-secondary-container': '#1C2E21',
+      'tertiary': '#EBD8D8',
+      'on-tertiary': '#2D1D1E',
+      'tertiary-container': '#F3E4E3',
+      'on-tertiary-container': '#3D2627',
+      'surface': '#F6F8F4',
+      'surface-container-lowest': '#FFFFFF',
+      'surface-container-low': '#EDF2EA',
+      'surface-container': '#E3ECE0',
+      'surface-container-high': '#D8E3D4',
+      'on-surface': '#1B2B20',
+      'on-surface-variant': '#4A5B4E',
+      'outline': '#6E8072',
+      'outline-variant': '#CFDDD0',
+    });
+    globalThis.tailwind.config.theme.extend.fontFamily = {
+      'display': ['"Cormorant Garamond"', 'serif'],
+      'headline': ['"Cormorant Garamond"', 'serif'],
+      'title': ['"DM Sans"', 'sans-serif'],
+      'body': ['"DM Sans"', 'sans-serif'],
+      'label': ['"DM Sans"', 'sans-serif'],
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar (Centered Editorial) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-md md:px-xl h-20 flex items-center justify-between gap-md">
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-lg">
+          <a href="../home-editorial/GloweHomeEditorial.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../shop/GloweShop.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Shop</a>
+          <a href="../young-skin/GloweYoungSkin.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Young Skin</a>
+          <a href="../timeless/GloweTimeless.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Timeless</a>
+        </nav>
+
+        <a href="../home-editorial/GloweHomeEditorial.html" class="font-headline text-headline-lg-mobile md:text-headline-md text-on-surface tracking-tight shrink-0">
+          <span data-design-text-token="headline-md">Glowé</span>
+        </a>
+
+        <div class="flex items-center gap-lg">
+          <nav aria-label="Secondary navigation" class="hidden lg:flex items-center gap-lg">
+            <a href="../skin-age-quiz/GloweSkinAgeQuiz.html" class="font-body text-label-lg text-primary border-b-2 border-primary pb-xs" data-design-text-token="label-lg">Skin Age</a>
+            <a href="../routine-builder/GloweBuildRoutine.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Build My Routine</a>
+            <a href="../ingredients/GloweIngredients.html" class="font-body text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Ingredients</a>
+          </nav>
+
+          <div class="flex items-center gap-xs shrink-0">
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search products" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="View wishlist" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            </button>
+            <a href="../cart/GloweCartCheckout.html" id="bag-button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Open shopping bag" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+              <span id="bag-count" class="absolute top-1 right-1 min-w-4 h-4 px-xs rounded-full bg-primary text-on-primary font-body text-label-sm flex items-center justify-center tabular-nums">0</span>
+            </a>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Account" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Quiz Header -->
+      <section class="max-w-7xl mx-auto px-md md:px-xl pt-2xl pb-xl">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-md">
+          <span class="inline-flex items-center rounded-full bg-tertiary-container text-on-tertiary-container px-md py-xs font-body text-label-md" data-design-text-token="label-md">
+            60-Second Interactive Experience
+          </span>
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            What&#39;s Your Skin Age?
+          </h1>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Your birth age is just one number. Let&#39;s discover what your skin is telling you.
+          </p>
+        </div>
+      </section>
+
+      <!-- Interactive Quiz Card -->
+      <section class="max-w-4xl mx-auto px-md md:px-xl pb-2xl">
+        <div id="quiz-container" class="bg-secondary-container border border-outline-variant rounded-lg p-xl md:p-2xl flex flex-col gap-xl">
+          <!-- Progress Bar -->
+          <div class="flex flex-col gap-xs">
+            <div class="flex items-center justify-between font-body text-label-md text-on-secondary-container">
+              <span id="question-step-label">Question 1 of 6</span>
+              <span id="question-percent" class="tabular-nums">17%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+              <div id="quiz-progress" class="h-full bg-primary transition-all duration-300" style="width: 17%;"></div>
+            </div>
+          </div>
+
+          <!-- Question Body -->
+          <div class="flex flex-col gap-lg">
+            <h2 id="question-title" class="font-headline text-headline-md text-on-secondary-container text-balance">
+              How does your skin usually feel after washing your face?
+            </h2>
+
+            <div id="question-options" class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+              <button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">Comfortable</button>
+              <button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">Tight</button>
+              <button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">Oily</button>
+              <button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">Dry</button>
+              <button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">Combination</button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-md border-t border-outline-variant">
+            <button type="button" onclick="prevQuestion()" class="inline-flex items-center gap-xs rounded-full bg-surface-container-lowest border border-outline-variant px-lg py-sm font-body text-label-lg text-on-surface hover:bg-surface-container">
+              Back
+            </button>
+            <div class="flex items-center gap-sm">
+              <button type="button" onclick="showResults()" class="inline-flex items-center rounded-full px-lg py-sm font-body text-label-md text-on-secondary-container underline">
+                Preview Sample Result
+              </button>
+              <button type="button" onclick="nextQuestion()" class="inline-flex items-center rounded-full bg-primary text-on-primary px-xl py-sm font-body text-label-lg hover:bg-on-primary-container">
+                Next Question
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sample Results Panel (Shown on completion or Preview Result) -->
+        <div id="results-container" class="mt-xl bg-surface-container-lowest border border-outline-variant rounded-lg p-xl md:p-2xl flex flex-col gap-xl">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-lg border-b border-outline-variant pb-xl">
+            <div class="flex flex-col gap-xs">
+              <span class="inline-flex self-start items-center rounded-full bg-primary-container text-on-primary-container px-md py-xs font-body text-label-md">Your Glow Profile</span>
+              <h2 class="font-headline text-headline-lg text-on-surface">Your Glow Profile is: Hydration Hero</h2>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+                Your skin thrives on gentle, moisture-locking layers and consistent daily sun protection.
+              </p>
+            </div>
+            <div class="bg-secondary-container border border-outline-variant rounded-lg p-lg text-center shrink-0">
+              <span class="font-body text-label-md text-on-secondary-container block">Skin Profile Score</span>
+              <span class="font-headline text-display-lg text-primary tabular-nums">82<span class="text-headline-sm text-on-surface-variant">/100</span></span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-md">
+            <h3 class="font-headline text-headline-md text-on-surface">Recommended Routine for You</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-md flex items-center gap-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApDdsATWKKVL3TmOJp-VH8YJLQz22Apvzsm0r7zfyzJKAChipCvcfgN1A4CUQFW8zh9cJ9iB_Gs7l4biEbMACLdHMvVLvP-E5qNFgEoin_-FSwBOkcf9Gb4oRAj0dqyDBKilytoIFHTQGXgrLf5leLdSZKP6Beb13qiLhX15wjUIc7o-MI0ZWuVAT09Hqf0-zDq8XsUmL4p8bX72eGhJyAtOp-lLb67uojru5aRoxrOraj3L508m-UyDcU" alt="Glowé Gentle Cleanser" class="w-16 h-16 rounded object-cover shrink-0" data-stitch-original-src="28fb3d767bf0a058===../../images/product_cleanser.jpg">
+                <div>
+                  <span class="font-body text-label-sm text-primary">Step 1 · Cleanse</span>
+                  <p class="font-title text-title-md text-on-surface">Glowé Gentle Cleanser</p>
+                </div>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-md flex items-center gap-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBszRKtxLxQXGegrZF8augf1ejBFFPAUY6kuqKgWaJV0uZqwD8qsGRDvG9AOshoWpYtIMX8DgFR4_QPB-_rfFWXasXRNLgF0k2ZT_nfGFklaLC9quaFc-9Xzz_9Yckd8IpI-DXKWjgm6RijGjMvGxgNFj-5x8xQJH7QSWxDvDfIkzf08tBhLJdRbhdDy-4f7HzrWsPRuPmFyMTig9gpV7XUTwDcUlxZYb__NSXEXPbfS_lJ_qmF7Wo" alt="Glowé Glass Skin Serum" class="w-16 h-16 rounded object-cover shrink-0" data-stitch-original-src="467f477bee18a150===../../images/product_serum.jpg">
+                <div>
+                  <span class="font-body text-label-sm text-primary">Step 2 · Hydrate</span>
+                  <p class="font-title text-title-md text-on-surface">Glowé Glass Skin Serum</p>
+                </div>
+              </div>
+              <div class="bg-surface-container-low border border-outline-variant rounded-md p-md flex items-center gap-md">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJmtDZdny47z4MZ9aWpunfgvX4PpU7Qnq8czAn0459B37Angspl8j7r5mtXY-Py4-2RHoVaERIlnTR6bejByDbq_hwTHrUeZzK4M-Xa00d3zTzav12wav9kpn2wZ-aQBYWQIsBuH-bDhiM_ERSjMZ0EQiYLm-K5oMrL1-gX5E4FQRBwQTmvJvbDBskFWgszGsRhBoOAIugCJi18_l38rR94kZ22LXMGpntQImAnoQkpU6FFqEIMwtckVCsnz97" alt="Glowé Dew Drop Moisturizer" class="w-16 h-16 rounded object-cover shrink-0" data-stitch-original-src="3ca72e72f890d73b===../../images/product_moisturizer.jpg">
+                <div>
+                  <span class="font-body text-label-sm text-primary">Step 3 · Lock In</span>
+                  <p class="font-title text-title-md text-on-surface">Glowé Dew Drop Moisturizer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-md pt-md border-t border-outline-variant">
+            <p class="font-body text-label-sm text-on-surface-variant">
+              Your Glow Profile is an entertainment and skincare-guidance tool, not a medical or dermatological assessment.
+            </p>
+            <a href="../routine-builder/GloweBuildRoutine.html" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-xl py-md font-body text-label-lg hover:bg-on-primary-container">
+              Customize This Routine
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low border-t border-outline-variant mt-xl">
+      <div class="max-w-7xl mx-auto px-md md:px-xl py-2xl">
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-xl pb-2xl border-b border-outline-variant">
+          <div class="col-span-2 md:col-span-1 flex flex-col gap-sm">
+            <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Glowé</span>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Glow At Every Stage.</p>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Shop</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">All Products</a></li>
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">Cleansers</a></li>
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">Moisturizers</a></li>
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">Serums</a></li>
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">Sunscreen</a></li>
+              <li><a href="../shop/GloweShop.html" class="hover:text-on-surface">Skincare Sets</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Explore</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="../skin-age-quiz/GloweSkinAgeQuiz.html" class="hover:text-on-surface">Skin Age Quiz</a></li>
+              <li><a href="../routine-builder/GloweBuildRoutine.html" class="hover:text-on-surface">Build Your Routine</a></li>
+              <li><a href="../ingredients/GloweIngredients.html" class="hover:text-on-surface">Ingredients</a></li>
+              <li><a href="../young-skin/GloweYoungSkin.html" class="hover:text-on-surface">Young Skin</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">About</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="../about/GloweAboutContact.html" class="hover:text-on-surface">Our Story</a></li>
+              <li><a href="../about/GloweAboutContact.html" class="hover:text-on-surface">Contact</a></li>
+              <li><a href="../about/GloweAboutContact.html" class="hover:text-on-surface">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-sm">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Social</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-md text-on-surface-variant">
+              <li><a href="#top" class="hover:text-on-surface">Instagram</a></li>
+              <li><a href="#top" class="hover:text-on-surface">Pinterest</a></li>
+              <li><a href="#top" class="hover:text-on-surface">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-lg flex flex-col sm:flex-row items-center justify-between gap-sm font-body text-label-md text-on-surface-variant">
+          <span>© 2026 Glowé Skincare. All rights reserved.</span>
+          <span>Your Skin. Your Glow. Every Day.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const questions = [
+      { q: 'How does your skin usually feel after washing your face?', opts: ['Comfortable', 'Tight', 'Oily', 'Dry', 'Combination'] },
+      { q: 'How often does your skin feel dehydrated?', opts: ['Almost never', 'Sometimes', 'Often', 'Almost every day'] },
+      { q: 'How consistent are you with skincare?', opts: ['Every day', 'Most days', 'Sometimes', 'Rarely'] },
+      { q: 'How often do you use sunscreen?', opts: ['Every day', 'Sometimes', 'Rarely', 'Never'] },
+      { q: 'How much sleep do you usually get?', opts: ['8+ hours', '6–8 hours', '4–6 hours', 'It varies a lot'] },
+      { q: 'How would you describe your current skin concerns?', opts: ['Dryness', 'Oiliness', 'Uneven-looking tone', 'Dullness', 'Sensitivity', 'Fine lines', 'Dehydration', 'None'] }
+    ];
+    let step = 0;
+    function renderQuestion() {
+      const item = questions[step];
+      document.getElementById('question-step-label').textContent = 'Question ' + (step + 1) + ' of ' + questions.length;
+      const pct = Math.round(((step + 1) / questions.length) * 100);
+      document.getElementById('question-percent').textContent = pct + '%';
+      document.getElementById('quiz-progress').style.width = pct + '%';
+      document.getElementById('question-title').textContent = item.q;
+      const box = document.getElementById('question-options');
+      box.innerHTML = item.opts.map((o) =>
+        '<button type="button" onclick="selectOption(this)" class="quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors">' + o + '</button>'
+      ).join('');
+    }
+    function selectOption(btn) {
+      document.querySelectorAll('.quiz-opt').forEach((el) => {
+        el.className = 'quiz-opt text-left bg-surface-container-lowest border border-outline-variant rounded-md p-md font-title text-title-md text-on-surface hover:border-primary hover:bg-primary-container transition-colors';
+      });
+      btn.className = 'quiz-opt text-left bg-primary text-on-primary border border-primary rounded-md p-md font-title text-title-md transition-colors';
+    }
+    function nextQuestion() {
+      if (step < questions.length - 1) {
+        step += 1;
+        renderQuestion();
+      } else {
+        showResults();
+      }
+    }
+    function prevQuestion() {
+      if (step > 0) {
+        step -= 1;
+        renderQuestion();
+      }
+    }
+    function showResults() {
+      const el = document.getElementById('results-container');
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+
+</body></html>

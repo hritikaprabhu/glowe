@@ -1,0 +1,6 @@
+{
+  "name": "Glowé Skincare",
+  "description": "Simple skincare made for every stage of your skin journey. Discover gentle daily essentials, transparent ingredients, and a routine tailored to your skin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
